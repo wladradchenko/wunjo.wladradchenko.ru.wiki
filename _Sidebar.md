@@ -3,7 +3,6 @@
 - [Home](https://github.com/wladradchenko/wunjo.wladradchenko.ru/wiki)
 - English
   - [How to install the application](https://github.com/wladradchenko/wunjo.wladradchenko.ru/wiki/How-to-install-the-application)
-  - [How to change the default directory for the .wunjo folder](https://github.com/wladradchenko/wunjo.wladradchenko.ru/wiki/How-to-change-the-default-directory-for-the-.wunjo-folder)
   - How to add another application language
   - Speech documentation
     - [How manually install model for text to speech](https://github.com/wladradchenko/wunjo.wladradchenko.ru/wiki/How-manually-install-model-for-text-to-speech)
