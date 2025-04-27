@@ -1,3 +1,7 @@
+## Community
+
+The best way to support the development of the project is by becoming a member of our community. Join us on [Patreon](https://www.patreon.com/wladradchenko) and [Boosty](https://boosty.to/wunjo) to stay up to date with all the latest news. Additionally, subscribe to [Telegram channel](https://t.me/wladblog) to learn more.
+
 ## Why Donate?
 
 This application is a product of countless hours of development, testing, and refining to offer you the best experience. It's entirely open-source and free to use. However, maintaining and improving the application incurs costs for development, hosting, and more.
@@ -45,6 +49,6 @@ If you have any questions or suggestions, feel free to get in touch:
 - **Author:** [Wladislav Radchenko](https://github.com/wladradchenko/)
 - **Email:** [i@wladradchenko.ru](mailto:i@wladradchenko.ru)
 - **Project:** [GitHub Repository](https://github.com/wladradchenko/wunjo.wladradchenko.ru)
-- **Application website:** [wladradchenko.ru/wunjo](https://wladradchenko.ru/wunjo)
+- **Application website:** [wunjo.online](https://wunjo.online)
 
 Thank you for your support!
