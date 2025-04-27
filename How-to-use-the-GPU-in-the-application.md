@@ -1,4 +1,4 @@
-Enhance the performance and speed of operations in the Wunjo AI application by harnessing the power of your GPU. To achieve this, you need to install NVIDIA CUDA drivers. This guide will help you with the installation process on various operating systems.
+Enhance the performance and speed of operations in the Wunjo application by harnessing the power of your GPU. To achieve this, you need to install NVIDIA CUDA drivers or ZLUDA for AMD. This guide will help you with the installation process on various operating systems.
 
 ### Prerequisites
 
@@ -10,7 +10,7 @@ Ensure that your system meets the following requirements before installing CUDA:
 
 ### Recommended CUDA Version
 
-For the best compatibility and performance, we recommend installing **CUDA 11.8**.
+For the best compatibility and performance, we recommend installing **CUDA 12.6**.
 
 ### Installation Guide
 
@@ -18,7 +18,7 @@ Follow the instructions below to install CUDA on your operating system:
 
 #### Windows
 
-1. Visit the [NVIDIA CUDA Toolkit download page](https://developer.nvidia.com/cuda-downloads) or [NVIDIA CUDA Toolkit 11.8](https://developer.nvidia.com/cuda-11-8-0-download-archive).
+1. Visit the [NVIDIA CUDA Toolkit download page](https://developer.nvidia.com/cuda-downloads) or [NVIDIA CUDA Toolkit 12.6](https://developer.nvidia.com/cuda-12-6-0-download-archive).
 2. Choose the appropriate version for your system and download the installer.
 3. Run the installer and follow the on-screen instructions to complete the installation.
 4. Restart your system to finalize the installation.
